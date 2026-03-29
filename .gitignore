@@ -1,0 +1,10 @@
+node_modules/
+.DS_Store
+unpackage/
+dist/
+.hbuilderx/
+.idea/
+.vscode/
+*.log
+.env
+package-lock.json

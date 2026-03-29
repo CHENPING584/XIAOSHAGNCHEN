@@ -1,0 +1,12 @@
+version: '3.4'
+
+services:
+  uviewui:
+    image: uviewui
+    build:
+      context: uni_modules/uview-ui
+      dockerfile: ./Dockerfile
+    environment:
+      NODE_ENV: production
+    ports:
+      - 3000:3000

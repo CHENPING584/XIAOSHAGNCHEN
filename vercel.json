@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "API/index.js",
+      "use": "@vercel/node"
+    },
+    {
+      "src": "Admin/package.json",
+      "use": "@vercel/static-build",
+      "config": {
+        "distDir": "dist"
+      }
+    }
+  ],
+  "routes": [
+    {
+      "src": "/api/(.*)",
+      "dest": "/API/index.js"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "/Admin/dist/$1"
+    }
+  ]
+}

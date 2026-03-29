@@ -1,0 +1,264 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body,
+#app,
+.wrapper {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+body {
+    font-family: 'PingFang SC', "Helvetica Neue", Helvetica, "microsoft yahei", arial, STHeiTi, sans-serif;
+    background: linear-gradient(180deg, #f4f7fb 0%, #eef3f8 100%);
+    color: #1f2937;
+}
+
+a {
+    text-decoration: none
+}
+
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: rgba(148, 163, 184, 0.45);
+    border-radius: 999px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+
+.content-box {
+    position: absolute;
+    left: 282px;
+    right: 0;
+    top: 82px;
+    bottom: 0;
+    padding-bottom: 24px;
+    -webkit-transition: left .3s ease-in-out;
+    transition: left .3s ease-in-out;
+    background: linear-gradient(180deg, #f4f7fb 0%, #eef3f8 100%);
+}
+
+.content {
+    width: auto;
+    height: 100%;
+    padding: 20px 20px 24px;
+    overflow-y: scroll;
+    box-sizing: border-box;
+}
+
+.content-collapse {
+    left: 104px;
+}
+
+.container {
+    padding: 24px;
+    background: rgba(255, 255, 255, 0.92);
+    border: 1px solid rgba(226, 232, 240, 0.85);
+    border-radius: 20px;
+    box-shadow: 0 20px 45px rgba(15, 23, 42, 0.08);
+    backdrop-filter: blur(12px);
+}
+
+.crumbs {
+    margin: 0 0 18px;
+}
+
+.el-table th {
+    background-color: #f8fafc !important;
+    color: #475569;
+}
+
+.el-card {
+    border: 1px solid rgba(226, 232, 240, 0.85) !important;
+    border-radius: 20px !important;
+    box-shadow: 0 16px 40px rgba(15, 23, 42, 0.08) !important;
+}
+
+.el-card__body {
+    border-radius: 20px;
+}
+
+.pagination {
+    margin: 20px 0;
+    text-align: right;
+}
+
+.plugins-tips {
+    padding: 20px 10px;
+    margin-bottom: 20px;
+}
+
+.el-button+.el-tooltip {
+    margin-left: 10px;
+}
+
+.el-table tr:hover {
+    background: #f6faff;
+}
+
+.el-table,
+.el-table tr,
+.el-table td {
+    background: transparent;
+}
+
+.el-table {
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.el-button {
+    border-radius: 12px !important;
+    font-weight: 500;
+}
+
+.el-input__inner,
+.el-textarea__inner {
+    border-radius: 12px !important;
+}
+
+.el-dialog,
+.el-drawer {
+    border-radius: 20px 20px 0 0;
+}
+
+.el-menu--vertical .el-menu--popup {
+    min-width: 170px;
+    padding: 10px;
+    border: 1px solid rgba(30, 41, 59, 0.9);
+    border-radius: 18px;
+    background: linear-gradient(180deg, #0f172a 0%, #172554 100%) !important;
+    box-shadow: 0 20px 40px rgba(15, 23, 42, 0.3);
+    z-index: 4000 !important;
+}
+
+.el-menu--vertical .el-menu--popup .el-menu-item,
+.el-menu--vertical .el-menu--popup .el-submenu__title {
+    height: 44px;
+    line-height: 44px;
+    margin: 4px 0;
+    color: #cbd5e1 !important;
+    border-radius: 12px;
+    background: transparent !important;
+}
+
+.el-menu--vertical .el-menu--popup .el-menu-item:hover,
+.el-menu--vertical .el-menu--popup .el-submenu__title:hover {
+    color: #fff !important;
+    background: rgba(59, 130, 246, 0.2) !important;
+}
+
+.el-menu--vertical .el-menu--popup .el-menu-item.is-active {
+    color: #fff !important;
+    background: linear-gradient(90deg, rgba(37, 99, 235, 0.96), rgba(14, 165, 233, 0.96)) !important;
+}
+
+.mgb20 {
+    margin-bottom: 20px;
+}
+
+.move-enter-active,
+.move-leave-active {
+    transition: opacity .5s;
+}
+
+.move-enter,
+.move-leave {
+    opacity: 0;
+}
+
+/*BaseForm*/
+
+.form-box {
+    width: 600px;
+}
+
+.form-box .line {
+    text-align: center;
+}
+
+.el-time-panel__content::after,
+.el-time-panel__content::before {
+    margin-top: -7px;
+}
+
+.el-time-spinner__wrapper .el-scrollbar__wrap:not(.el-scrollbar__wrap--hidden-default) {
+    padding-bottom: 0;
+}
+
+/*Upload*/
+
+.pure-button {
+    width: 150px;
+    height: 40px;
+    line-height: 40px;
+    text-align: center;
+    color: #fff;
+    border-radius: 3px;
+}
+
+.g-core-image-corp-container .info-aside {
+    height: 45px;
+}
+
+.el-upload--text {
+    background-color: #fff;
+    border: 1px dashed #d9d9d9;
+    border-radius: 6px;
+    box-sizing: border-box;
+    width: 360px;
+    height: 180px;
+    text-align: center;
+    cursor: pointer;
+    position: relative;
+    overflow: hidden;
+}
+
+.el-upload--text .el-icon-upload {
+    font-size: 67px;
+    color: #97a8be;
+    margin: 40px 0 16px;
+    line-height: 50px;
+}
+
+.el-upload--text {
+    color: #97a8be;
+    font-size: 14px;
+    text-align: center;
+}
+
+.el-upload--text em {
+    font-style: normal;
+}
+
+/*VueEditor*/
+
+.ql-container {
+    min-height: 400px;
+}
+
+.ql-snow .ql-tooltip {
+    transform: translateX(117.5px) translateY(10px) !important;
+}
+
+.editor-btn {
+    margin-top: 20px;
+}
+
+/*markdown*/
+
+.v-note-wrapper .v-note-panel {
+    min-height: 500px;
+}
