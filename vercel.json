@@ -4,13 +4,6 @@
     {
       "src": "API/index.js",
       "use": "@vercel/node"
-    },
-    {
-      "src": "Admin/package.json",
-      "use": "@vercel/static-build",
-      "config": {
-        "distDir": "dist"
-      }
     }
   ],
   "routes": [
@@ -20,7 +13,7 @@
     },
     {
       "src": "/(.*)",
-      "dest": "/Admin/dist/$1"
+      "dest": "/API/index.js"
     }
   ]
 }
